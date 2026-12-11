@@ -27,3 +27,6 @@ At this point in my refinement process, I wanted to focus on non-school sanction
 
 
 This left me with the research question of how Carleton's students expressed their individuality, through the use of non-school sanctioned stickers and graffiti on campus. With a particular focus in spaces of high volume like walking paths (indoor and outdoor) and bathrooms. 
+
+
+This scope allows for anyone to be able to continue this research, at any point in the year and in any place on campus. 
