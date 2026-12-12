@@ -1,6 +1,6 @@
 
 
-Worked with Konstantine to get a map - space syntax 
+Worked with Konstantine to get a map - space syntax - finding a PDF copy file of the blueprints 
 
 
 
