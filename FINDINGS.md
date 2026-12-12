@@ -9,8 +9,7 @@ The next set of images in the file were also taken by me on the same walk to cla
 I had success using Kobotoolbox to record my findings, please see the Kobotoolbox File for a view of data collection sheet I built based on the graveyard template. I kept the form short to allow for any student in a rush to class, to be able to pull out their form and quickly capture some data. The key word here is quickly, I was unsuccessful in recruiting other students in my project, but I had still designed the form to be used by any student without significant background knowledge or gaps in interpretation.
 
 
-Worked with Konstantine to get a map - space syntax - finding a PDF copy file of the blueprints 
-
+I worked with my classmate Konstantine a few times throughout this project, despite working on own projects, we were still able to collaborate and provide input on each other's project. He suggested that I conduct a space syntax with my data. Together we figured out where the maintenance building was, and visited their office in order to inquire about building floor plans and blueprints. This proved to be easier said than done. They were able to give me a regular map of campus and an email (KMP.Service.Centre@carleton.ca), with the instruction to email them with the specific building and room I was needing the plans for since there are thousands of individual floor plans all with their own PDFs. I sent them an email to get access to the universal washroom that is outside of Rooster's Cafe in the University Centre. I chose this location to make my potential space syntax because it is a highly frequented area, that provides individual stalls for any gender. Also choosing it based on convenience for its proximity to my classroom and my regular route to and from class, but also because of the fact that it is not a gendered space and so its access is limited. Unfortunately, my email has not yet been responded to and so I did not obtain the PDF floor plans. 
 
 
 
