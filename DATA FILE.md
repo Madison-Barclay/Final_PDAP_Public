@@ -1,8 +1,5 @@
 # Data Collected and Collection Methods 
 
-This file contains images of the evolution in the scope of this research project and the data collected. 
-
-The images below were collected by me on my walk to class from my parking spot. All taken on: September 25th, 2026. This was the first attempt at collecting data before I refined my scope. I was particularly interested in garbage and 
 
 <img width="768" height="1024" alt="E444A551-DF84-4B9D-9C9F-B62E60562704_1_105_c" src="https://github.com/user-attachments/assets/879b2741-9a49-4da6-930c-586804888883" />
 
