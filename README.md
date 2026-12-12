@@ -11,7 +11,7 @@ The next file to review pertains to the Data file. This file shows the main vari
 
 Following is the Findings file, containing all of the analysis of the different approaches explored during the process of this research. 
 
-To accompany the Findings file, the reader can then view the Kobotoolbox file to see the questions that came with collecting data 'in the field'. Kobotoolbox is a free toolkit for collecting and managing data in challenging environments - or in this case, a busy campus. 
+To accompany the Findings file, the reader can then view the Kobotoolbox file to see the questions that came with collecting data 'in the field'. Kobotoolbox is a free toolkit for collecting and managing data in challenging environments - or in this case, a busy campus. Afterwards the reader can view the paper map that maintenance provided in the Campus Map file.
 
 Last, the Next Steps file provides a suggestion on further exploration of expressions of student individuality on campus. 
 
