@@ -4,7 +4,11 @@ The Data file contains images that demonstrate the evolution in the scope of thi
 
 The images in the file were collected by me, on my walk to class from my parking spot. All taken on: September 25th, 2026. This was the first attempt at collecting data before I refined my scope. I was particularly interested in garbage and anything out of the ordinary, but the issue this approach created was the subjectivity in what someone deems out of the ordinary. 
 
-The next set of images in the file were also taken by me on the same walk to class from my car. The date was  
+The next set of images in the file were also taken by me on the same walk to class from my car. The date was October 5th, 2026. This round still included garbage, but it was the time when I decided to focus more on sticker placement and graffiti. 
+
+I had success using Kobotoolbox to record my findings, please see the Kobotoolbox File for a view of data collection sheet I built based on the graveyard template. I kept the form short to allow for any student in a rush to class, to be able to pull out their form and quickly capture some data. The key word here is quickly, I was unsuccessful in recruiting other students in my project, but I had still designed the form to be used by any student without significant background knowledge or gaps in interpretation.
+
+
 Worked with Konstantine to get a map - space syntax - finding a PDF copy file of the blueprints 
 
 
