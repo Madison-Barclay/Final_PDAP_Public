@@ -7,9 +7,11 @@ To understand the flow of this PDAP, the reader should start with the Research Q
 
 The reader should see the FAIR & CARE Table file next, as Carleton University is situated on the traditional, unceded, and unsurrendered territory of the Algonquin Anishinaabeg Nation. The data collected in this research is not used with the intention to cause harm to the indigenous communities who are present on campus. 
 
-The next file to review pertains to the Data file. This file shows the main variables collected and implemented for analysis. It also exemplifies the refinement process for the scope of the research question while data was being collected. 
+The next file to review pertains to the Data file. This file shows the main variables collected and implemented for analysis. It also exemplifies the refinement process for the scope of the research question while data was being collected. It is organized in three sections as the data collected evolves with the research question being refined. 
 
-Following is the Finding file, containing all of the analysis of the different approaches explored during the process of this research. 
+Following is the Findings file, containing all of the analysis of the different approaches explored during the process of this research. 
+
+To accompany the Findings file, the reader can then view the Kobotoolbox file to see the questions that came with collecting data 'in the field'. Kobotoolbox is a free toolkit for collecting and managing data in challenging environments - or in this case, a busy campus. 
 
 Last, the Next Steps file provides a suggestion on further exploration of expressions of student individuality on campus. 
 
