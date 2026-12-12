@@ -18,3 +18,17 @@
 <img width="768" height="1024" alt="E78FDFBD-EEC4-4EAE-B944-EAF39083EFBB_1_105_c" src="https://github.com/user-attachments/assets/63e7069a-15bf-4083-bc9f-7ed0336260b9" />
 
 <img width="768" height="1024" alt="A6D91043-5E7B-4B8C-AC39-62A2EFB963C0_1_105_c" src="https://github.com/user-attachments/assets/86ac219f-41a7-4a27-9ad2-e573c849fb59" />
+
+# Second Round of Data Collection - Refinement in Progress 
+
+<img width="768" height="1024" alt="2359A6C7-C656-41A6-B6F0-9F46883282EE_1_105_c" src="https://github.com/user-attachments/assets/c5d8536b-8336-4c74-9bdb-d2d14175567f" />
+
+<img width="768" height="1024" alt="1BC8F011-D583-4FB9-A062-1A071687C2BD_1_105_c" src="https://github.com/user-attachments/assets/06e00ae7-c83f-423c-bbb6-c0dd5adcc0b0" /> 
+
+<img width="768" height="1024" alt="DE2D7687-CEE2-4C5E-A1A6-4D682903852F_1_105_c" src="https://github.com/user-attachments/assets/05fca6d9-71ba-4427-be3f-8f4049f17e59" />
+
+<img width="768" height="1024" alt="E10AE0EE-37A6-4995-81EA-BDDF72DB2E4B_1_105_c" src="https://github.com/user-attachments/assets/7824455c-5654-4530-a37c-1bc3d4e2d89d" />
+
+
+<img width="768" height="1024" alt="E903CB8C-79C4-4B82-B6BD-1074E699CB47_1_105_c" src="https://github.com/user-attachments/assets/9715b8ca-3aa3-4b55-a028-ce7818b98205" />
+
