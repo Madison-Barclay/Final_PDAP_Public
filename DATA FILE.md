@@ -1,4 +1,4 @@
-# Data Collected and Collection Methods 
+# Data Collected - Pre Refining of Research Question
 
 
 <img width="768" height="1024" alt="E444A551-DF84-4B9D-9C9F-B62E60562704_1_105_c" src="https://github.com/user-attachments/assets/879b2741-9a49-4da6-930c-586804888883" />
